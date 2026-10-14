@@ -6,7 +6,9 @@
 
 [打开版本下载页](https://github.com/ches852222-sys/shijie/releases/tag/v0.4.27)
 
-适用于 Windows 10/11 64位。下载 Assets 中的 **饰界外发版-安装程序-0.4.27.exe**；Shijie-Illustrated-Guide-0.4.27.pdf 为11页图文指南，DOCX为可编辑版本。Read-Me-zh-CN.txt为安装提示，SHA256.txt用于校验全部交付文件。
+适用于 Windows 10/11 64位。下载 Assets 中的 **Shijie-External-Setup-0.4.27.exe**；Shijie-Illustrated-Guide-0.4.27.pdf 为11页图文指南，DOCX为可编辑版本。Read-Me-zh-CN.txt为安装提示，SHA256-GitHub.txt用于校验GitHub下载文件；SHA256.txt对应完整交付包内的原文件名。
+
+完整交付包 **Shijie-External-0.4.27-Full-Package.zip** 包含中文命名安装程序、PDF和Word指南、提示及校验文件。英文名安装程序可直接运行；主机上传局域网团队更新包时，使用ZIP内的“饰界外发版-安装程序-0.4.27.exe”。两者安装程序内容与哈希相同。
 
 安装包SHA256：`17cd60eace84e2897cf03064596d7ff62e74cb7cb8c8be1c1ccbee111be7bbcf`。
 

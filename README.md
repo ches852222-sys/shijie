@@ -49,7 +49,7 @@
 
 ## 版本与下载
 
-请前往 [0.4.27 下载页](https://github.com/ches852222-sys/shijie/releases/tag/v0.4.27)，在 Assets 中下载安装程序、11 页图文指南（PDF / Word）及 SHA256 校验文件。安装程序未作数字签名。升级请先完整备份，先更新主机，再更新全部成员客户端。
+请前往 [0.4.27 下载页](https://github.com/ches852222-sys/shijie/releases/tag/v0.4.27)，在 Assets 中下载安装程序、11 页图文指南（PDF / Word）及完整交付ZIP与SHA256校验文件。下载文件使用SHA256-GitHub.txt校验，ZIP内文件使用SHA256.txt校验。安装程序未作数字签名。升级请先完整备份，先更新主机，再更新全部成员客户端。
 
 GitHub 的 Code → Download ZIP 下载的是介绍资料；请使用 Releases 中的安装程序。
 
